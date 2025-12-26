@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>For You ❤️</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            text-align: center;
+            font-family: 'Arial', sans-serif;
+            color: white;
+            padding-top: 50px;
+        }
+        h1 {
+            font-size: 40px;
+        }
+        p {
+            font-size: 22px;
+        }
+        button {
+            padding: 15px 25px;
+            font-size: 18px;
+            border: none;
+            border-radius: 20px;
+            margin: 10px;
+            cursor: pointer;
+        }
+        .yes {
+            background-color: #4CAF50;
+            color: white;
+        }
+        .no {
+            background-color: #f44336;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Hey Manisha ❤️</h1>
+<p>
+I don’t know when it happened,<br>
+but talking to you became my favorite part of the day 🌸
+</p>
+
+<h2>Will you be mine? 💖</h2>
+
+<button class="yes" onclick="yesClick()">Yes 😊</button>
+<button class="no" onclick="noClick()">No 😢</button>
+
+<p id="response"></p>
+
+<script>
+function yesClick() {
+    document.getElementById("response").innerHTML =
+    "Yayyy! You just made my heart smile 💕";
+}
+function noClick() {
+    document.getElementById("response").innerHTML =
+    "It’s okay… you’re still special 🌙";
+}
+</script>
+
+</body>
+</html>
